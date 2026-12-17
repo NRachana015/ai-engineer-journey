@@ -248,6 +248,7 @@ ai-engineer-journey/
 ├── 03_Pandas/
 ├── 04_Mathematics_and_Statistics/
 ├── 05_Data_Analysis_and_Visualization/
+│   └── Power_BI/
 ├── 06_Machine_Learning/
 ├── 07_Deep_Learning/
 ├── 08_Computer_Vision/
