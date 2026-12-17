@@ -12,7 +12,7 @@
 
 ## 👩‍💻 About This Repository
 
-Welcome to my **AI Engineer Journey**!
+Welcome to my AI Engineer Journey!
 
 I am a final-year B.Tech Computer Science student specializing in **Artificial Intelligence and Machine Learning (AIML)**.
 
