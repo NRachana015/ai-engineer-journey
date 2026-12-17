@@ -64,6 +64,7 @@ My focus is not just on understanding theoretical concepts, but also on strength
 - Matplotlib
 - Seaborn
 - Data Cleaning and Preprocessing
+- Power BI
 - Exploratory Data Analysis (EDA)
 - Data Manipulation and Visualization
 - SQL Fundamentals
