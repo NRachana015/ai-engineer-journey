@@ -145,5 +145,14 @@ print(wow)
 
 '''
 TUPLE 
-
 '''
+# Example
+wow=(12,32,5,1,5,43)
+print(wow)
+print(type(wow))
+# Built-in Functions Used with Tuples
+wow=(23,12,45,23,1234,4)
+print(len(wow))
+print(max(wow))
+print(min(wow))
+print(sum(wow))
