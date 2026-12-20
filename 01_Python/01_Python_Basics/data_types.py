@@ -72,6 +72,7 @@ Python has three main sequence types:
 
 2. Tuple (tuple)
 - Stores multiple values.
+- Allows different types of elements (int,float,list,complex,loop,repeat)
 - Ordered and unchangeable (immutable).
 - Allows duplicate values.
 - Uses parentheses ().
@@ -156,3 +157,33 @@ print(len(wow))
 print(max(wow))
 print(min(wow))
 print(sum(wow))
+# Important Tuple Methods
+wow=(2,3,2,4,2)
+print(wow.count(3))
+# index
+wow=(4,2,1)
+print(wow.index(1))
+'''
+# Important Tuple Operations
+- Repetition (*)
+- Iteration (for)
+- Membership (in)
+- Identity (is)
+
+'''
+# Example
+wow1=(43,21,53,76,23,98)
+wow2=(76,23,76,23,54,23)
+# repetation (*)
+print(wow1*4) 
+# itration (for) 
+for i in wow2:
+    print(i)
+# Membership (in)
+print(wow1 in wow2)
+# Identity (is)
+print(wow1 is wow2)
+
+no1=(1,2,3)
+no2=(1,2,3)
+print(no1 is no2)
