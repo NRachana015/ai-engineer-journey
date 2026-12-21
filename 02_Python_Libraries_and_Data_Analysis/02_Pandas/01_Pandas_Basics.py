@@ -24,6 +24,7 @@ import pandas as pd
 Pandas provides two main data structures:
 
 1. Series
+
 -A one-dimensional labeled array.
 -Stores a single column of data.
 -Can contain different data types.
@@ -37,6 +38,7 @@ series = pd.Series(data)
 print(series)
 
 2. DataFrame
+
 -A two-dimensional labeled data structure.
 -Contains rows and columns.
 -Similar to a table in Excel or a database.
@@ -57,9 +59,5 @@ print(df)
 # pd.read.excel()
 # pd.read_csv()
 
-import pandas as pd
-data=[12,23,42,12]
-series=pd.Series(data)
-print(series)
 
 
