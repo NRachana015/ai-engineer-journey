@@ -138,3 +138,7 @@ s = pd.Series([10, None, 30])
 print(s.isnull())
 print(s.fillna(0))
 print(s.dropna())
+
+# - isnull() identifies missing values.
+# - fillna(0) replaces missing values with zero.
+# - dropna() removes missing values.
